@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether emergent abilities in large language models are fundamental capabilities that appear unpredictably with scale or are artifacts caused by evaluation metric choices.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A asserts that emergent abilities in large language models appear unpredictably at larger scales and cannot be extrapolated from smaller models. Paper B disputes this finding, arguing that emergence is an illusion resulting from the use of nonlinear or discontinuous evaluation metrics. By applying linear or continuous metrics, Paper B shows that performance improvements across scales are actually smooth and predictable."
+}

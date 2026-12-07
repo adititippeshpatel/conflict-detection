@@ -1,0 +1,21 @@
+{
+  "pair_id": "pair-2-attention",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Attention is not Explanation",
+    "authors": "Sarthak Jain, Byron C. Wallace",
+    "year": 2019,
+    "doi_or_url": "https://arxiv.org/abs/1902.10186"
+  },
+  "paper_b": {
+    "title": "Attention is not not Explanation",
+    "authors": "Sarah Wiegreffe, Yuval Pinter",
+    "year": 2019,
+    "doi_or_url": "https://arxiv.org/abs/1908.04626"
+  },
+  "conflicting_claim": "Attention weights in neural NLP models do not provide meaningful or valid explanations for model predictions.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Abstract: Finds learned attention weights often correlate poorly with gradient feature importance and alternative attention distributions can yield similar predictions.",
+  "evidence_b": "Abstract: Challenges Jain and Wallace's assumptions and tests, arguing conclusions depend on the definition of explanation and proposing four alternative tests showing attention can be informative under specific setups.",
+  "explanation": "The two papers dispute whether attention mechanisms can serve as valid explanations in NLP models. Wiegreffe and Pinter argue that Jain and Wallace's negative conclusion hinges on specific assumptions, definitions of explanation, and experimental tests rather than proving attention cannot explain predictions."
+}

@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Transformer-based architectures are superior and highly effective solutions for long-term time-series forecasting.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A claims that its efficient Transformer-based model, Informer, successfully addresses Transformer limitations to significantly outperform existing methods in long sequence time-series forecasting. In contrast, Paper B contends that self-attention mechanisms inherently cause temporal information loss, questioning the suitability of Transformers for time-series modeling. Furthermore, Paper B empirically demonstrates that a set of simple one-layer linear models consistently outperforms sophisticated Transformer-based models across multiple real-world datasets."
+}

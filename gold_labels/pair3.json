@@ -1,0 +1,21 @@
+{
+  "pair_id": "pair-3-emergence",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": "Jason Wei et al.",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2206.07682"
+  },
+  "paper_b": {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": "Rylan Schaeffer, Brando Miranda, Sanmi Koyejo",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2304.15004"
+  },
+  "conflicting_claim": "Large language models exhibit sharp, unpredictable emergent abilities at scale that cannot be predicted from smaller models.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Abstract: Reports abilities absent in smaller models that appear abruptly in larger models and are unpredictable by extrapolating smaller-model performance.",
+  "evidence_b": "Abstract: Argues apparent emergent abilities arise largely from nonlinear or discontinuous evaluation metrics rather than abrupt shifts in model behavior across scale.",
+  "explanation": "Wei et al. describe sharp, unpredictable capability jumps as models scale up, whereas Schaeffer et al. attribute those sharp jumps primarily to nonlinear or discontinuous evaluation metrics. Thus, the disagreement centers on whether emergence reflects a true qualitative shift in model behavior or an artifact of how performance is measured."
+}

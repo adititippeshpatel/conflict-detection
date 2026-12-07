@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether emergent abilities in large language models are fundamental, unpredictable changes in capability resulting from model scale or merely artifacts of non-linear evaluation metrics.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A argues that emergent abilities are intrinsic, unpredictable phenomena that appear sharply as large language models scale up and cannot be predicted from smaller models. Paper B challenges this view, providing evidence that these apparent emergent abilities are an artifact of the researchers' choice of non-linear or discontinuous metrics rather than structural shifts in model capability. When evaluated using linear or continuous metrics, model performance demonstrates smooth and predictable scaling across sizes."
+}

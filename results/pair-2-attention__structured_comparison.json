@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Attention weights in neural NLP models provide meaningful explanations for model predictions.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A argues that attention weights do not offer meaningful explanations because they correlate poorly with gradient-based feature importance and alternative attention distributions can produce identical outputs. Paper B challenges this conclusion, arguing that Paper A's testing setup and assumptions are flawed. By proposing alternative diagnostic frameworks, baselines, and experimental protocols, Paper B demonstrates that attention mechanisms can still provide plausible explanations under more rigorous evaluation conditions."
+}

@@ -1,0 +1,21 @@
+{
+  "pair_id": "pair-1-ltsf",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+    "authors": "Haoyi Zhou et al.",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2012.07436"
+  },
+  "paper_b": {
+    "title": "Are Transformers Effective for Time Series Forecasting?",
+    "authors": "Ailing Zeng et al.",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2205.13504"
+  },
+  "conflicting_claim": "Transformer-based models are effective and superior for long-term time-series forecasting compared to simple linear baselines.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Abstract and proposed architecture: Introduces Informer (ProbSparse self-attention, distilling) as an efficient Transformer designed for long sequence time-series forecasting.",
+  "evidence_b": "Abstract and experiments: Argues permutation-invariant self-attention loses temporal order and shows simple one-layer LTSF-Linear models outperform Transformer LTSF models across tested datasets.",
+  "explanation": "Both papers examine long-term time-series forecasting but reach opposite practical conclusions on whether Transformer architectures are effective for the task. Zeng et al. contend that self-attention's permutation invariance harms temporal ordering and show simple linear models beat or match complex Transformers in their setup."
+}
